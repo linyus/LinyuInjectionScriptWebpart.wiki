@@ -7,4 +7,4 @@
 * [SharePoint Modern Page 的脚本引入部件](https://www.cnblogs.com/jianyus/p/15823245.html)
 * [SharePoint Online 部件InjectionScriptWebpart制作新闻详情](https://www.cnblogs.com/jianyus/p/15871494.html)
 * [SharePoint Online 部件InjectionScriptWebpart制作新闻列表](https://www.cnblogs.com/jianyus/p/15871315.html)
-
+* [SharePoint Online 部件InjectionScriptWebpart制作图片轮播](https://www.cnblogs.com/jianyus/p/15872799.html)
